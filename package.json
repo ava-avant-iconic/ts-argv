@@ -1,0 +1,41 @@
+{
+  "name": "ts-argv",
+  "version": "1.0.0",
+  "description": "Lightweight, type-safe CLI argument parser for TypeScript — positional args, flags, options, variadic params, help generation, and zero dependencies",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "argv",
+    "argument-parser",
+    "command-line",
+    "type-safe",
+    "typescript",
+    "flags",
+    "options",
+    "parser",
+    "zero-dependency"
+  ],
+  "author": "AVA <ava@avant-iconic.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-argv"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "@types/jest": "^29.5.0"
+  }
+}
